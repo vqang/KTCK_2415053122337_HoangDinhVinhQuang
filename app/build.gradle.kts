@@ -18,6 +18,9 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    buildFeatures  {
+        viewBinding = true
+    }
     buildTypes {
         release {
             optimization {
@@ -40,5 +43,6 @@ dependencies {
     implementation(libs.material)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.espresso.core)
+    implementation("androidx.recyclerview:recyclerview:1.4.0")
     androidTestImplementation(libs.androidx.junit)
 }
